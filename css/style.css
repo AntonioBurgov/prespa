@@ -144,3 +144,6 @@ dialog{border:0;padding:0;color:var(--ink);background:#f6f9fb;max-width:none;max
  .drop{align-items:end}.drop>img{object-position:78% 50%}.drop::before{background:linear-gradient(transparent 12%,rgb(12 20 32/.92) 62%)}.drop .wrap{padding-block:60svh 6rem}.checkout fieldset{grid-template-columns:1fr}.gw{font-size:30vw}.pano{margin-top:-42vw}.count{gap:1.2rem}}
 @media(max-height:520px) and (orientation:landscape){.brand{width:5.6rem}.hero{min-height:20rem}.hinfo{top:54%}.hinfo h1{font-size:18vh}.hdesc,.rate,.hfacts{display:none}.szrow{margin-top:.5rem}.err{min-height:1.2rem;line-height:1.2}.sw{padding:.15rem .6rem .15rem .2rem}.sw img{width:2.400rem;height:2.400rem}.swatches{gap:.15rem;top:56%;width:9rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}}
+@media(max-width:350px) and (orientation:portrait){.szrow{gap:.4rem}.szrow .sizes{flex-wrap:nowrap;gap:.1rem}.hinfo .sz{min-width:2.45rem;padding:0 .2rem}}
+.fg{pointer-events:none}
+html{overflow-x:clip}/* Safari: само на body не стига, пръстът мести страницата */
