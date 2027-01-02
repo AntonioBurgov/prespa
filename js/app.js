@@ -2,6 +2,7 @@
 const $=id=>document.getElementById(id),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion: reduce)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
 const store={get(k){try{return JSON.parse(localStorage.getItem('prespa-'+k))}catch{return null}},set(k,v){try{localStorage.setItem('prespa-'+k,JSON.stringify(v))}catch{}}};
+{const u=new URL(location.href),w=u.searchParams.get('lang');if(w==='en'||w==='bg'){store.set('lang',w);u.searchParams.delete('lang');history.replaceState(null,'',u)}}   // ?lang=en отваря направо английския
 let lang=store.get('lang')==='en'?'en':'bg',t=TXT[lang],hi=0,hSize=null;
 let bag=(store.get('bag')||[]).filter(l=>ITEMS[l.id]?.s.includes(l.s)&&l.q>0),favs=new Set((store.get('fav')||[]).filter(i=>ITEMS[i]));
 const eur=n=>n+'\u00a0€',I=p=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`,src=i=>`img/${i.img}.webp`;
